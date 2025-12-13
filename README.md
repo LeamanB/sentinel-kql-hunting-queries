@@ -9,19 +9,19 @@ This repository contains KQL hunting queries built and validated in Microsoft Se
 ### 1. Anomalous Sign-In Activity
 Aggregates authentication attempts and failures by user and IP address to highlight abnormal login behavior and prioritize investigation targets.
 
-(screenshots/anomalous-signins.png)
+![Anomalous Sign-In Activity](screenshots/anomalous-signins.png)
 
 
 ### 2. Suspicious Authentication Patterns
 This query focuses on repeated failed sign-ins across applications and IP addresses, supporting investigations into credential abuse, misconfiguration, or brute-force activity.
 
-(screenshots/suspicious-authentication-patterns.png)
+![Suspicious Authentication Patterns](screenshots/suspicious-authentication-patterns.png)
 
 
-### 3. Audit Activity Overview
+### 3. Audit Activity Summary
 Summarizes Azure AD audit events by operation type to provide visibility into recent identity and administrative changes within the tenant.
 
-(screenshots/audit-activity-summary.png)
+![Audit Activity Summary](screenshots/audit-activity-summary.png)
 
 ---
 
