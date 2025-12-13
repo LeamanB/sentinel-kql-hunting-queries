@@ -1,0 +1,7 @@
+SigninLogs
+| where TimeGenerated > ago(7d)
+| summarize Attempts=count(),
+          Failures=countif(ResultType != 0)
+          by UserPrincipalName, IPAddress
+| order by Attempts desc
+| take 25

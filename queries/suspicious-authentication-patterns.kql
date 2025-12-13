@@ -1,0 +1,6 @@
+SigninLogs
+| where TimeGenerated > ago(7d)
+| where ResultType != 0
+| summarize Failures=count() by UserPrincipalName, AppDisplayName, IPAddress
+| order by Failures desc
+| take 25

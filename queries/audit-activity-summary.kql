@@ -1,0 +1,5 @@
+AuditLogs
+| where TimeGenerated > ago(7d)
+| summarize Events=count() by OperationName
+| order by Events desc
+| take 25
